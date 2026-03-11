@@ -4,11 +4,11 @@ A full-stack MERN application for managing hospital shift handovers, patient bed
 
 ## Tech Stack
 
-- **Frontend**: React 18 + React Router v6 
+- **Frontend**: React 18 + React Router v6 (no Tailwind — pure CSS with CSS variables)
 - **Backend**: Node.js + Express.js
 - **Database**: MongoDB + Mongoose
 - **Auth**: JWT tokens (12hr expiry)
-- **Deploy**: Netlify (frontend) + Render (backend)
+- **Deploy**: Vercel (frontend) + Render (backend)
 
 ---
 
